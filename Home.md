@@ -1,7 +1,10 @@
+# Setting up the bash
 echo 'export PS1="\[\033[38;5;190m\]\u\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;45m\]\w\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;190m\]>\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]"' >> ~/.bashrc && source ~/.bashrc
 
+# Updating the system
 sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get dist-upgrade -y
 
+# Installing necessary packages for developers
 sudo apt-get install build-essential ubuntu-restricted-extras -y
 
 sudo apt-get install vim git git-core git-gui cmake terminator -y
