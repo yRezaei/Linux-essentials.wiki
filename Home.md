@@ -1,4 +1,9 @@
 # Setting up the bash
+In order to convert your user name and directory path appearance in the bash:
+From [user]@[PC-name]:[path/to/some/directory] & 
+To   [user] [path/to/some/directory] >
+execute the following code:
+
 echo 'export PS1="\[\033[38;5;190m\]\u\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;45m\]\w\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;190m\]>\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]"' >> ~/.bashrc && source ~/.bashrc
 
 # Updating the system
