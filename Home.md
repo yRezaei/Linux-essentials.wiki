@@ -1,8 +1,5 @@
 # Setting up the bash
-In order to convert your user name and directory path appearance in the bash:
-From [user]@[PC-name]:[path/to/some/directory] & 
-To   [user] [path/to/some/directory] >
-execute the following code:
+In order to modify the user name and directory path appearance in the bash, we need to change the "~/.bashrc" file. The default configuration is "user@PC-name:path/to/some/directory &", to change it to "user path/to/some/directory >", we need to add the bellow settings to "~/.bashrc" file.
 
 echo 'export PS1="\[\033[38;5;190m\]\u\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;45m\]\w\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;190m\]>\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]"' >> ~/.bashrc && source ~/.bashrc
 
