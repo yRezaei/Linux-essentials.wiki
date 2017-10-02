@@ -1,10 +1,10 @@
 # IDE
-## VIM
+1. VIM
 ```
 sudo apt-get install vim
 ```
 
-## Visual Studio Code
+2. Visual Studio Code
 ```
 curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg && \
 sudo mv microsoft.gpg /etc/apt/trusted.gpg.d/microsoft.gpg && \
@@ -14,7 +14,7 @@ sudo apt-get install code
 ```
 
 # Programming language
-## Latest gcc - g++
+1. Latest gcc - g++
 ```
 sudo apt-get software-properties-common -y && \
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
@@ -24,7 +24,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /u
 sudo update-alternatives --config gcc
 ```
 
-## Python 3.x
+2. Python 3.x
 ```
 cd ~/Downloads && \
 wget https://repo.continuum.io/archive/Anaconda3-4.4.0-Linux-x86_64.sh && \
@@ -34,11 +34,12 @@ source ~/.bashrc && \
 conda update conda
 ```
 
-# GUI, OpenGL, ... 
+# GUI, OpenGL, ...
+1. Few OpenGl related packages
 ```
 sudo apt-get install mesa-utils libxmu-dev libxi-dev libgl-dev libosmesa-dev -y
 ```
-## Glew - The OpenGL Extension Wrangler Library
+2. Glew - The OpenGL Extension Wrangler Library
 ```
 cd ~/Downloads && \
 git clone https://github.com/nigels-com/glew.git glew && \
@@ -50,7 +51,7 @@ sudo ln -s /usr/lib64/libGLEW.so.2.1 /usr/local/lib/libGLEW.so.2.1 && \
 cd && rm -rf ~/Downloads/glew
 ```
 
-## GLM - OpenGL Mathematics
+3. GLM - OpenGL Mathematics
 ```
 cd ~/Downloads && \
 git clone https://github.com/g-truc/glm.git glm && \
@@ -61,7 +62,7 @@ sudo make install && \
 cd && rm -rf ~/Downloads/glm
 ```
 
-## SDL - Simple DirectMedia Layer
+4. SDL - Simple DirectMedia Layer
 ```
 cd ~/Downloads && \
 git clone https://github.com/SDL-mirror/SDL.git sdl && \
