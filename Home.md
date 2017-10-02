@@ -1,13 +1,11 @@
-echo 'export PS1="\[\033[38;5;190m\]\u\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;45m\]\w\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]\[\033[38;5;190m\]>\[$(tput sgr0)\]\[\033[38;5;15m\] \[$(tput sgr0)\]"' >> ~/.bashrc && source ~/.bashrc
-
-sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get dist-upgrade -y
-
-sudo apt-get install build-essential ubuntu-restricted-extras -y
-
-sudo apt-get install vim git git-core git-gui cmake terminator -y
-
-wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - && sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/googlechrome.list' && sudo apt-get update && sudo apt-get install google-chrome-stable
-
-curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg && sudo mv microsoft.gpg /etc/apt/trusted.gpg.d/microsoft.gpg && sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main" > /etc/apt/sources.list.d/vscode.list'
-
-sudo add-apt-repository ppa:graphics-drivers/ppa && sudo apt update
+# Linux (Ubuntu) Essentials
+## Installing latest gcc (7.2)
+`sudo apt-get update -y && \
+sudo apt-get upgrade -y && \
+sudo apt-get dist-upgrade -y && \
+sudo apt-get install build-essential software-properties-common -y && \
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
+sudo apt-get update -y && \
+sudo apt-get install gcc-7 g++-7 -y && \
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && \
+sudo update-alternatives --config gcc`
