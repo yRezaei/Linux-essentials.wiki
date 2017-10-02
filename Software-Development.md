@@ -1,9 +1,4 @@
 # IDE
-## OpenGL Related Packages
-```
-sudo apt-get install mesa-utils libxmu-dev libxi-dev libgl-dev libosmesa-dev -y
-```
-
 ## VIM
 ```
 sudo apt-get install vim
@@ -18,6 +13,7 @@ sudo apt-get update && \
 sudo apt-get install code
 ```
 
+# Programming language
 ## Latest gcc - g++
 ```
 sudo apt-get software-properties-common -y && \
@@ -28,6 +24,20 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /u
 sudo update-alternatives --config gcc
 ```
 
+## Python 3.x
+```
+cd ~/Downloads && \
+wget https://repo.continuum.io/archive/Anaconda3-4.4.0-Linux-x86_64.sh && \
+bash Anaconda3-4.4.0-Linux-x86_64.sh && \
+rm Anaconda3-4.4.0-Linux-x86_64.sh  && \
+source ~/.bashrc && \
+conda update conda
+```
+
+# GUI, OpenGL, ... 
+```
+sudo apt-get install mesa-utils libxmu-dev libxi-dev libgl-dev libosmesa-dev -y
+```
 ## Glew - The OpenGL Extension Wrangler Library
 ```
 cd ~/Downloads && \
@@ -60,4 +70,12 @@ cd sdl && \
 make && \
 sudo make install && \
 cd && rm -rf ~/Downloads/sdl
+```
+
+# Eigen - C++ template library for linear algebra
+```cd ~/Downloads && \
+hg clone https://bitbucket.org/eigen/eigen/ && \
+cd eigen && mkdir build && cd build && cmake .. && \
+sudo make install && \
+cd && rm -rf ~/Downloads/eigen
 ```
