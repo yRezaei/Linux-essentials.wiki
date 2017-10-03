@@ -24,10 +24,13 @@ sudo apt-get install gconf-service gconf-service-backend gconf2-common libasound
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb && \
 sudo dpkg -i google-chrome*.deb && \
 sudo apt-get update && \
+rm -rf google-chrome*.deb && \
 wget https://chromedriver.storage.googleapis.com/2.22/chromedriver_linux64.zip && \
 unzip chromedriver_linux64.zip && \
 sudo cp ./chromedriver /usr/bin/ && \
 sudo chmod ugo+rx /usr/bin/chromedriver && \
+rm -rf chromedriver_linux64.zip && \
+rm -rf chromedriver && \
 sudo apt-get -y install libxpm4 libxrender1 libgtk2.0-0 libnss3 libgconf-2-4 && \
 sudo apt-get -y install xvfb gtk2-engines-pixbuf && \
 sudo apt-get -y install xfonts-cyrillic xfonts-100dpi xfonts-75dpi xfonts-base xfonts-scalable && \
