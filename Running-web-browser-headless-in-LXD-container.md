@@ -51,5 +51,8 @@ Xvfb -ac :99 -screen 0 1280x1024x16 &
 export DISPLAY=:99
 ```
 
-
+# Testing
+```
+xwd -root -display :99 | convert xwd:- screenshot.png
+```
 
