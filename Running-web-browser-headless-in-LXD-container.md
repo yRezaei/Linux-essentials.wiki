@@ -1,0 +1,44 @@
+# Installing the LXD container
+1. Adding user to "lxd" user group
+```
+sudo groupadd --system lxd && \
+sudo usermod -G lxd -a <username>
+```
+
+2. Installing the LXD
+```
+sudo apt-get install lxd lxd-client zfsutils-linux bridge-utils
+```
+
+3. Configuring the LXD
+```
+sudo dpkg-reconfigure -p medium lxd && \
+sudo lxd init && \
+lxc network create lxdbr0 && \
+lxc network attach lxdbr0 my-container default eth0
+```
+
+# Headless apllication requirments
+```
+sudo apt-get install gconf-service gconf-service-backend gconf2-common libasound2 libasound2-data libgconf-2-4 libnspr4 libnss3 libnss3-nssdb fonts-liberation xdg-utils libxss1 libappindicator1 libindicator7 && \
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb && \
+sudo dpkg -i google-chrome*.deb && \
+sudo apt-get update && \
+wget https://chromedriver.storage.googleapis.com/2.22/chromedriver_linux64.zip && \
+unzip chromedriver_linux64.zip && \
+sudo cp ./chromedriver /usr/bin/ && \
+sudo chmod ugo+rx /usr/bin/chromedriver && \
+sudo apt-get -y install libxpm4 libxrender1 libgtk2.0-0 libnss3 libgconf-2-4 && \
+sudo apt-get -y install xvfb gtk2-engines-pixbuf && \
+sudo apt-get -y install xfonts-cyrillic xfonts-100dpi xfonts-75dpi xfonts-base xfonts-scalable && \
+sudo apt-get -y install imagemagick x11-apps
+```
+
+# Running the X Virtual Framebuffer
+```
+Xvfb -ac :99 -screen 0 1280x1024x16 &
+export DISPLAY=:99
+```
+
+
+
