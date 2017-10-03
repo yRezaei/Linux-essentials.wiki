@@ -52,7 +52,13 @@ export DISPLAY=:99
 ```
 
 # Testing
+1. Inside container
 ```
 xwd -root -display :99 | convert xwd:- screenshot.png
+```
+2. Inside host
+```
+lxc file pull <container-name>/home/ubuntu/screenshot.png . && \
+display screenshot.png
 ```
 
