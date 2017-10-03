@@ -28,6 +28,7 @@ lxc exec <container-name> -- sudo --login --user ubuntu
 ```
 sudo apt update && sudo apt upgrade -y && \
 sudo apt-get install gconf-service gconf-service-backend gconf2-common libasound2 libasound2-data libgconf-2-4 libnspr4 libnss3 libnss3-nssdb fonts-liberation xdg-utils libxss1 libappindicator1 libindicator7 && \
+sudo apt -y install vim git unzip && \
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb && \
 sudo dpkg -i google-chrome*.deb && \
 sudo apt-get update && \
