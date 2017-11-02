@@ -84,8 +84,8 @@ git clone https://github.com/zeromq/libzmq.git libzmq  && \
 cd libzmq && ./autogen.sh && ./configure && make && sudo make install && sudo ldconfig && \
 cd .. && rm -rf libzmq  && \
 git clone https://github.com/zeromq/cppzmq.git cppzmq && \
-cd cppzmq && mkdir build && cd build &6 cmake .. && sudo make -j4 install && \
-cd .. && rm -rf cppzmq && cd
+cd cppzmq && mkdir build && cd build && cmake .. && sudo make -j4 install && \
+cd && rm -rf ~/Downloads/cppzmq
 ```
 
 # Eigen - C++ template library for linear algebra
