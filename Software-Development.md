@@ -1,3 +1,8 @@
+# Packages and tools for configuration
+```
+sudo apt install cmake libtool pkg-config autoconf automake -y
+```
+
 # IDE
 1. VIM
 ```
