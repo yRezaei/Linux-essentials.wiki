@@ -77,9 +77,20 @@ make && \
 sudo make install && \
 cd && rm -rf ~/Downloads/sdl
 ```
+#Networking - ZMQ
+```
+cd ~/Downloads && \
+git clone https://github.com/zeromq/libzmq.git libzmq  && \
+cd libzmq && ./autogen.sh && ./configure && make && sudo make install && sudo ldconfig && \
+cd .. && rm -rf libzmq
+git clone https://github.com/zeromq/cppzmq.git cppzmq && \
+cd cppzmq && mkdir build && cd build &6 cmake .. && sudo make -j4 install
+cd .. && rm -rf cppzmq && cd
+```
 
 # Eigen - C++ template library for linear algebra
-```cd ~/Downloads && \
+```
+cd ~/Downloads && \
 hg clone https://bitbucket.org/eigen/eigen/ && \
 cd eigen && mkdir build && cd build && cmake .. && \
 sudo make install && \
