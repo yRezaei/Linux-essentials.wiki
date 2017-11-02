@@ -77,14 +77,14 @@ make && \
 sudo make install && \
 cd && rm -rf ~/Downloads/sdl
 ```
-#Networking - ZMQ
+# Networking - ZMQ
 ```
 cd ~/Downloads && \
 git clone https://github.com/zeromq/libzmq.git libzmq  && \
 cd libzmq && ./autogen.sh && ./configure && make && sudo make install && sudo ldconfig && \
-cd .. && rm -rf libzmq
+cd .. && rm -rf libzmq  && \
 git clone https://github.com/zeromq/cppzmq.git cppzmq && \
-cd cppzmq && mkdir build && cd build &6 cmake .. && sudo make -j4 install
+cd cppzmq && mkdir build && cd build &6 cmake .. && sudo make -j4 install && \
 cd .. && rm -rf cppzmq && cd
 ```
 
