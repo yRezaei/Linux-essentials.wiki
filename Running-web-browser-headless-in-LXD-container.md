@@ -47,7 +47,7 @@ sudo apt-get -y install imagemagick x11-apps
 
 # Running the X Virtual Framebuffer
 ```
-Xvfb -ac :99 -screen 0 1280x1024x16 &
+Xvfb -ac :99 -screen 0 1600x900x24 &
 export DISPLAY=:99
 ```
 
