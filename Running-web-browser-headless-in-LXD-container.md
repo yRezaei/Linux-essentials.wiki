@@ -62,3 +62,10 @@ lxc file pull <container-name>/home/ubuntu/screenshot.png . && \
 display screenshot.png
 ```
 
+# IP rules for container
+```
+1. Adding
+   sudo iptables -t nat -A PREROUTING -p tcp -i enp2s0 --dport 44441 -j DNAT --to-destination 10.183.238.213:44441
+2. Removing
+   sudo iptables -t nat -D PREROUTING -p tcp -i enp2s0 --dport 44442 -j DNAT --to-destination 10.183.238.213:44442
+```
