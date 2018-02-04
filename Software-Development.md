@@ -21,12 +21,11 @@ sudo apt-get install code
 # Programming language
 1. Latest gcc - g++
 ```
-sudo apt-get software-properties-common -y && \
+sudo apt-get install software-properties-common -y && \
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
-sudo apt-get update -y && \
+sudo apt-get update && sud apt-get upgrade -y && \
 sudo apt-get install gcc-7 g++-7 -y && \
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && \
-sudo update-alternatives --config gcc
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7
 ```
 
 2. Python 3.x
