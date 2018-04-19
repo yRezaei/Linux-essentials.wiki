@@ -32,6 +32,17 @@ bash Anaconda3-4.4.0-Linux-x86_64.sh && \
 rm Anaconda3-4.4.0-Linux-x86_64.sh  && \
 source ~/.bashrc && \
 conda update conda
+
+function cleanup()
+{
+	[[ -n "$curl_output" ]] && rm -f "$curl_output"
+}
+curl_output=$(mktemp -t tmp.XXXXXXXXXX.curl.log)
+trap "rm -f $curl_output" EXIT
+latest="http://repo.continuum.io/archive/$(curl -s http://repo.continuum.io/archive/index.html | grep Linux-x86_64.sh | perl -nl -e 'm@<a.*? href="(.+)">(.+)</a@ig; print "$2\0$1"' | sort -nr | head -n 1 | cut -d '' -f2 | sed 's@./@@')"
+curl -o "$curl_output/anaconda.sh" "$latest"
+bash "$curl_output/anaconda.sh -b"
+cleanup
 ```
 
 # GUI, OpenGL, ...
