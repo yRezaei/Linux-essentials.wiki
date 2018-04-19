@@ -1,13 +1,9 @@
 # Packages and tools for configuration
 ```
-sudo apt install cmake libtool pkg-config autoconf automake -y
+sudo apt install vim wget curl git git-core vim terminator cmake libtool pkg-config autoconf automake -y
 ```
 
 # IDE
-1. VIM
-```
-sudo apt-get install vim
-```
 
 2. Visual Studio Code
 ```
